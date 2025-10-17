@@ -1,0 +1,20 @@
+export const PROFESIONES = [
+  "Abogado","Actor","Actriz","Administrador","Agricultor","Albañil","Analista de sistemas",
+  "Antropólogo","Arquitecto","Arqueólogo","Artista","Asistente social","Astrónomo","Atleta",
+  "Barbero","Bibliotecario","Biólogo","Bombero","Camarero","Carpintero","Científico",
+  "Cocinero","Comerciante","Compositor","Conductor","Consultor","Contador","Coreógrafo",
+  "Decorador","Dentista","Dermatólogo","Desarrollador","Diseñador gráfico","Diseñador industrial",
+  "Economista","Electricista","Empleado bancario","Enfermero","Entrenador","Escultor",
+  "Escritor","Estadístico","Estilista","Farmacéutico","Físico","Fotógrafo","Geógrafo","Geólogo",
+  "Gestor de proyectos","Historiador","Ingeniero civil","Ingeniero en software","Ingeniero industrial",
+  "Inspector","Instructor","Investigador","Jardinero","Juez","Locutor","Maestro","Mecánico",
+  "Médico","Meteorólogo","Militar","Minero","Músico","Notario","Obrero","Oficinista","Panadero",
+  "Paramédico","Pastelero","Periodista","Pescador","Pintor","Piloto","Plomero","Policía",
+  "Profesor","Programador","Psicólogo","Psiquiatra","Químico","Radiologista","Recepcionista",
+  "Recursos Humanos","Relaciones Públicas","Repartidor","Repostero","Soldador","Sociólogo",
+  "Técnico de laboratorio","Técnico en informática","Técnico en sonido","Terapista","Topógrafo",
+  "Traductor","Transportista","Vendedor","Veterinario","Videoeditor","Zoologo","Cheff",
+  "Contador público","Diseñador de interiores","Guía turístico","Agente inmobiliario",
+  "Piloto comercial","Enólogo","Arquero profesional","Actor de voz","Editor","Matemático",
+  "Gestor cultural","Desarrollador web","Diseñador UX/UI","Podólogo","Fonoaudiólogo"
+];

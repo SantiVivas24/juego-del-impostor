@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="google-site-verification" content="aznBAeGuoxPTuIq4r2yLC11Z30BQMXu14xTnOyXnjQQ" />
+  <title>Juego de Impostor</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="splash" class="splash">
+    <div class="splash-card">
+      <h1>Juego de <span class="neon-red">Impostor</span></h1>
+      <button id="startSplashBtn" class="btn splash-start">Empezar</button>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <h1>Juego de <span class="neon-red">Impostor</span></h1>
+  </header>
+
+  <main class="container">
+    <section class="card" id="setup">
+      <h2>Configuración</h2>
+      <div class="grid">
+        <label class="field">
+          <span>Categoría</span>
+          <select id="category">
+            <option value="comidas">Comidas</option>
+            <option value="paises">Países</option>
+            <option value="futbol">Jugadores de fútbol</option>
+            <option value="profesores">Profesores</option>
+            <option value="videojuegos">Videojuegos</option>
+            <option value="profesiones">Profesiones</option>
+            <option value="custom">Custom</option>
+          </select>
+        </label>
+
+        <label class="field hidden" id="customField">
+          <span>Palabras custom (separadas por comas)</span>
+          <textarea id="customWords" rows="3" placeholder="ej: gato, luna, avión"></textarea>
+          <small>Estas palabras solo se usarán cuando la categoría sea 'Custom'.</small>
+        </label>
+
+        <label class="field">
+          <span>Cantidad de jugadores</span>
+          <input type="number" id="players" min="5" max="10" value="5" />
+        </label>
+
+        <label class="field">
+          <span>Cantidad de impostores</span>
+          <input type="number" id="impostors" min="1" max="4" value="1" />
+          <small id="impostorHelp">Debe ser menor que la cantidad de jugadores.</small>
+        </label>
+      </div>
+
+      <button class="btn primary" id="startBtn">Iniciar juego</button>
+      <!-- editor removed: words come from data.js -->
+      <p class="hint">Los impostores se asignan aleatoriamente cada partida.</p>
+    </section>
+
+    <section class="card hidden" id="play">
+      <div class="status">
+        <span id="roundInfo">Jugador 1 de 5</span>
+        <span id="impostorInfo"></span>
+      </div>
+
+      <div class="playerPanel">
+        <h3 id="playerTitle">Turno del Jugador 1</h3>
+        <button class="btn reveal" id="revealBtn">Mostrar palabra</button>
+        <div class="word hidden" id="wordBox"></div>
+        <div class="timer hidden" id="timerBar"><div class="bar"></div></div>
+      </div>
+
+      <div class="controls">
+        <button class="btn ghost" id="resetBtn">Reiniciar</button>
+      </div>
+    </section>
+
+    <!-- editor removed -->
+  </main>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "nanoid": "https://esm.sh/nanoid@5.0.7"
+    }
+  }
+  </script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
